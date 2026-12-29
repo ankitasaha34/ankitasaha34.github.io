@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ankita Saha — Data Analytics & BI Professional</title>
+<title>Ankita Saha — Data Engineering, Analytics &amp; AI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -141,6 +141,7 @@
     .edu-gpa { display: inline-block; margin-top: 0.75rem; font-family: 'DM Mono', monospace; font-size: 0.82rem; color: var(--accent3); border: 1px solid rgba(137,196,160,0.25); padding: 0.25rem 0.65rem; border-radius: 2px; }
 
     /* PROJECTS */
+    .project-wrap { padding: 0 6rem 6rem; max-width: 1200px; margin: 0 auto; }
     .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
     .projects-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5px; background: var(--border); border: 1px solid var(--border); margin-top: 1.5px; }
     .project-card { background: var(--bg); padding: 2.25rem; transition: background 0.25s; position: relative; overflow: hidden; }
@@ -165,7 +166,8 @@
     .proj-link-only:hover { border-color: var(--accent); color: var(--accent); }
 
     /* SKILLS */
-    .skills-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
+    .skills-section { padding: 6rem; background: var(--bg); }
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
     .skill-block { background: var(--bg); padding: 1.75rem; }
     .skill-block-title { font-family: 'DM Mono', monospace; font-size: 0.77rem; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem; }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -220,8 +222,24 @@
       .exp-item { grid-template-columns: 1fr; gap: 0.75rem; }
       .projects-grid, .projects-grid-2, .edu-grid, .ai-projects-mini { grid-template-columns: 1fr; }
       .skills-grid { grid-template-columns: 1fr 1fr; }
+      .skills-section { padding: 4rem 2rem; }
+      .project-wrap { padding: 0 2rem 4rem; }
+      .contact-links, .nav-links { flex-wrap: wrap; }
+      nav { gap: 1rem; }
+      .stat { min-width: 130px; }
+
       .journey-section { padding: 4rem 2rem; }
       .contact-section { padding: 4rem 2rem; }
+    }
+    @media (max-width: 520px) {
+      nav { position: static; flex-direction: column; gap: 0.6rem; }
+      .nav-links { justify-content: center; gap: 0.55rem 1rem; }
+      .hero { padding: 3rem 1.25rem; min-height: auto; }
+      .section-wrap, .journey-section, .skills-section, .contact-section { padding: 3rem 1.25rem; }
+      .project-wrap { padding: 0 1.25rem 3rem; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .project-card, .edu-card { padding: 1.4rem; }
+      .proj-links, .contact-links { flex-wrap: wrap; }
     }
   </style>
 </head>
@@ -243,10 +261,13 @@
   <!-- HERO -->
   <div class="hero">
     <div class="hero-left">
-      <div class="hero-eyebrow">Open to full-time · May 2026</div>
-      <h1>Data Analytics<br/>and BI Professional<br/>with an <em>AI edge</em></h1>
-      <p class="hero-desc">MS Information Management at UIUC. Previously Amazon and LTIMindtree. Building production data pipelines, BI dashboards, and AI-powered analytics tools.</p>
-      <div class="work-auth">F-1 OPT · Available June 29, 2026 · STEM OPT eligible (3 years)</div>
+      <div class="hero-eyebrow">Open to full-time opportunities</div>
+
+<h1>Data Engineering<br/>Analytics &amp; <em>AI</em></h1>
+
+<p class="hero-desc">UIUC Master's graduate with experience at Amazon and LTIMindtree. Building scalable data pipelines, operational analytics solutions, and AI-powered applications.</p>
+
+<div class="work-auth">F-1 OPT · STEM OPT eligible</div>
       <div class="hero-pills">
         <span class="pill">SQL</span>
         <span class="pill">Power BI</span>
@@ -254,12 +275,13 @@
         <span class="pill">Python</span>
         <span class="pill">AWS</span>
         <span class="pill">Snowflake</span>
-        <span class="pill">Stakeholder Management</span>
+        <span class="pill">ETL/ELT</span>
+        <span class="pill">RAG</span>
       </div>
       <div class="hero-cta">
         <a href="#projects" class="btn btn-gold">View Projects</a>
-        <a href="https://www.linkedin.com/in/ankitasaha34/" class="btn btn-outline" target="_blank">LinkedIn</a>
-        <a href="https://github.com/ankitasaha34" class="btn btn-outline" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/ankitasaha34/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/ankitasaha34" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="mailto:ankitasaha34@gmail.com" class="btn btn-outline">Email</a>
       </div>
     </div>
@@ -276,8 +298,8 @@
 
   <!-- STATS -->
   <div class="stats-bar">
-    <div class="stat"><div class="stat-num">2+</div><div class="stat-label">Years Experience</div></div>
-    <div class="stat"><div class="stat-num">4M+</div><div class="stat-label">Records Processed</div></div>
+    <div class="stat"><div class="stat-num">3+</div><div class="stat-label">Years Experience</div></div>
+    <div class="stat"><div class="stat-num">10M+</div><div class="stat-label">Migration Records</div></div>
     <div class="stat"><div class="stat-num">8</div><div class="stat-label">Projects Built</div></div>
     <div class="stat"><div class="stat-num">40%</div><div class="stat-label">Manual Effort Reduced</div></div>
     <div class="stat"><div class="stat-num">3</div><div class="stat-label">Cloud Certifications</div></div>
@@ -289,40 +311,75 @@
       <div class="section-header">
         <div class="section-tag">Background</div>
         <h2 class="section-title">Work Experience</h2>
-        <p class="section-sub">Production analytics across audit, compliance, and BI at scale.</p>
+        <p class="section-sub">Enterprise data engineering, operational analytics, and AI-powered decision support.</p>
       </div>
       <div class="exp-list">
-
-  <div class="exp-item">
-    <div>
-      <div class="exp-company">Amazon</div>
-      <div class="exp-date">Summer 2025</div>
-    </div>
-    <div>
-      <div class="exp-title">Business Intelligence Engineer Intern, Internal Audit</div>
-    </div>
-  </div>
-
-  <div class="exp-item">
-    <div>
-      <div class="exp-company">LTIMindtree</div>
-      <div class="exp-date">2022 to 2024</div>
-    </div>
-    <div>
-      <div class="exp-title">Software Engineer, BI and Compliance Analytics</div>
-    </div>
-  </div>
-
-  <div class="exp-item">
-    <div>
-      <div class="exp-company">The Entrepreneurship Network</div>
-      <div class="exp-date">2021</div>
-    </div>
-    <div>
-      <div class="exp-title">Technical Program Management Intern</div>
-    </div>
-  </div>
-</div>
+        <div class="exp-item">
+          <div>
+            <div class="exp-company">Amazon</div>
+            <div class="exp-date">Jun – Aug 2025 · Seattle, WA</div>
+          </div>
+          <div>
+            <div class="exp-title">Business Intelligence Engineer Intern, Internal Audit</div>
+            <ul class="exp-points">
+              <li>Analyzed 4M+ audit-log records using SQL, Python and AWS Redshift; collaborated with 25+ stakeholders to define 12+ operational KPIs.</li>
+              <li>Built two QuickSight dashboards to identify workload, capacity and scheduling bottlenecks across concurrent audits.</li>
+              <li>Prototyped a RAG-based workflow to retrieve process documentation and generate structured process mappings.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div>
+            <div class="exp-company">LTIMindtree · Citibank</div>
+            <div class="exp-date">Jun 2022 – Aug 2024 · Mumbai, India</div>
+          </div>
+          <div>
+            <div class="exp-title">Software Engineer – Data &amp; Analytics</div>
+            <ul class="exp-points">
+              <li>Developed Oracle-to-Snowflake SQL ETL transformations and reconciliation checks across 10M+ records, reducing manual validation effort by 40%.</li>
+              <li>Investigated exceptions across 10+ reports; built 5+ Tableau dashboards for operations and compliance teams.</li>
+              <li>Standardized KPI logic and reduced reporting preparation time from three hours to 30 minutes.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div>
+            <div class="exp-company">Gies College of Business · UIUC</div>
+            <div class="exp-date">Oct 2024 – May 2026 · Champaign, IL</div>
+          </div>
+          <div>
+            <div class="exp-title">Course Assistant – Data Analytics &amp; Reporting</div>
+            <ul class="exp-points">
+              <li>Built Power BI dashboards using Power Query and DAX, reducing recurring reporting effort by approximately 70%.</li>
+              <li>Analyzed 2,000+ student profiles with SQL, Excel and cohort analysis to inform program decisions.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div>
+            <div class="exp-company">Gies College of Business · UIUC</div>
+            <div class="exp-date">Oct 2026 – Present · Champaign, IL</div>
+          </div>
+          <div>
+            <div class="exp-title">Course Assistant – AI in Business</div>
+            <ul class="exp-points">
+              <li>Support BDI 587 through rubric-based assessment and grading of AI coursework.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div>
+            <div class="exp-company">StoryBerrys</div>
+            <div class="exp-date">Jun 2021 – May 2022 · Mumbai, India</div>
+          </div>
+          <div>
+            <div class="exp-title">Data Analyst – Platform &amp; Content Analytics</div>
+            <ul class="exp-points">
+              <li>Analyzed acquisition, traffic and engagement using SQL, Google Analytics and Excel to inform content and growth decisions.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -368,95 +425,118 @@
       <div class="section-header">
         <div class="section-tag">Portfolio</div>
         <h2 class="section-title">Projects</h2>
-        <p class="section-sub">Data engineering, BI, cloud ML, and analytics projects built across multiple domains.</p>
+        <p class="section-sub">Data engineering, AI applications, supply chain optimization, cloud ML, and operational analytics.</p>
       </div>
     </div>
-    <div style="padding: 0 6rem 6rem; max-width: 1200px; margin: 0 auto;">
+    <div class="project-wrap">
       <div class="projects-grid">
+<div class="project-card">
+  <div class="proj-num">01 / AI Engineering</div>
+  <div class="proj-domain">LLM · SQL · Automation</div>
+  <div class="proj-title">AI Analytics Copilot</div>
 
-        <div class="project-card">
-          <div class="proj-num">01 / Data Engineering</div>
-          <div class="proj-domain">Healthcare · SQL · ML</div>
-          <div class="proj-title">Healthcare Claims Analytics Pipeline</div>
-          <div class="proj-desc">Fact-dimension data model on 4,500+ healthcare claims with analytics-ready schemas. SQL transformations to surface claim spend by provider specialty. ML classification with SMOTE to improve minority detection.</div>
-          <div class="proj-metric">
-            <strong>4,500+ claims</strong> · zero duplicates · zero null IDs<br/>
-            <strong>54% recall</strong> on minority class via SMOTE balancing<br/>
-            End-to-end automated data quality checks
-          </div>
-          <div class="proj-pills">
-            <span class="proj-pill">Python</span><span class="proj-pill">SQL</span><span class="proj-pill">scikit-learn</span><span class="proj-pill">SMOTE</span><span class="proj-pill">Fact-Dimension Modeling</span>
-          </div>
-          <a href="https://github.com/ankitasaha34/Healthcare_Claims_Analytics_Pipeline" class="proj-link-only" target="_blank">View on GitHub</a>
-        </div>
+  <div class="proj-desc">
+    Interactive AI-powered application that converts natural-language
+    questions into SQL for self-service analytics.
+  </div>
 
-        <div class="project-card">
-          <div class="proj-num">02 / BI and Cloud</div>
-          <div class="proj-domain">Azure · Power BI · Data Warehouse</div>
-          <div class="proj-title">Retail Analytics Dashboard</div>
-          <div class="proj-desc">Cloud-based star schema data warehouse on Azure for 3.4M+ Instacart orders. 5 Power BI dashboards with DAX surfacing sales trends, peak order days, and top-performing products. Self-serve analytics for stakeholders.</div>
-          <div class="proj-metric">
-            <strong>3.4M+ orders</strong> analyzed across Azure pipeline<br/>
-            <strong>5 Power BI dashboards</strong> with DAX<br/>
-            Identified top reorder product with 70K+ reorders
-          </div>
-          <div class="proj-pills">
-            <span class="proj-pill">Azure Data Factory</span><span class="proj-pill">Power BI</span><span class="proj-pill">DAX</span><span class="proj-pill">Azure SQL</span><span class="proj-pill">Blob Storage</span>
-          </div>
-          <a href="https://github.com/ankitasaha34/Retail_Analytics_A_Power_BI_Solution_Using_Azure_Cloud" class="proj-link-only" target="_blank">View on GitHub</a>
-        </div>
+  <div class="proj-metric">
+    Agentic SQL retry and error correction<br>
+    Schema-aware query generation<br>
+    Data governance and access guardrails
+  </div>
 
-        <div class="project-card">
-          <div class="proj-num">03 / Cloud ML</div>
-          <div class="proj-domain">AWS · SageMaker · Risk Modeling</div>
-          <div class="proj-title">Predicting Car Insurance Claims on AWS</div>
-          <div class="proj-desc">Two-stage ML pipeline on AWS S3 and SageMaker for real-time claim risk scoring. Reduced unnecessary severity scoring by 40% through conditional execution. SHAP for interpretability and risk driver identification.</div>
-          <div class="proj-metric">
-            <strong>40% reduction</strong> in unnecessary severity scoring<br/>
-            <strong>AWS SageMaker</strong> for scalable training and inference<br/>
-            SHAP-based interpretability for pricing decisions
-          </div>
-          <div class="proj-pills">
-            <span class="proj-pill">AWS SageMaker</span><span class="proj-pill">AWS S3</span><span class="proj-pill">Python</span><span class="proj-pill">SHAP</span><span class="proj-pill">SMOTE</span>
-          </div>
-          <a href="https://github.com/ankitasaha34/Predicting_Car_Insurance_Claims_with_Cloud_Based_Machine_Learning_on_AWS" class="proj-link-only" target="_blank">View on GitHub</a>
-        </div>
+  <div class="proj-pills">
+    <span class="proj-pill">Python</span>
+    <span class="proj-pill">Claude API</span>
+    <span class="proj-pill">DuckDB</span>
+    <span class="proj-pill">Streamlit</span>
+  </div>
 
-      </div>
-      <div class="projects-grid-2">
+  <div class="proj-links">
+<a href="https://github.com/ankitasaha34/ts-analyst-copilot" class="proj-link proj-link-secondary" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://ankita-ts-copilot.streamlit.app/" class="proj-link proj-link-primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+</div>
+</div>
 
-        <div class="project-card">
-          <div class="proj-num">04 / ML Research</div>
-          <div class="proj-domain">scikit-learn · Classification · Evaluation</div>
-          <div class="proj-title">Breast Cancer ML Classifier Evaluation</div>
-          <div class="proj-desc">Benchmarked and tuned 4 classifiers using cross-validation and ROC analysis. Achieved 99.1% accuracy and 0.99 ROC-AUC with tuned SVM. Compared interpretability vs performance to guide model selection.</div>
-          <div class="proj-metric">
-            <strong>99.1% accuracy</strong> · ROC-AUC 0.99 with tuned SVM<br/>
-            4 classifiers benchmarked via GridSearchCV<br/>
-            False negative minimization for safer diagnostics
-          </div>
-          <div class="proj-pills">
-            <span class="proj-pill">Python</span><span class="proj-pill">scikit-learn</span><span class="proj-pill">GridSearchCV</span><span class="proj-pill">ROC Analysis</span>
-          </div>
-          <a href="https://github.com/ankitasaha34/Comparative_Evaluation_of_ML_Classifiers_for_Breast_Cancer_Diagnosis" class="proj-link-only" target="_blank">View on GitHub</a>
-        </div>
-
-        <div class="project-card">
-          <div class="proj-num">05 / Analytics</div>
+<div class="project-card">
+          <div class="proj-num">02 / Supply Chain</div>
           <div class="proj-domain">R · Regression · Supply Chain</div>
           <div class="proj-title">Fast Fashion Supply Chain Optimization</div>
           <div class="proj-desc">Joined 4 supply chain datasets with 82K+ records to analyze shipping delays, warehouse selection, and logistics cost drivers. Regression model predicting total shipping and production costs across 20 warehouses and 5 factories.</div>
           <div class="proj-metric">
-            <strong>82K+ records</strong> across 20 warehouses and 5 factories<br/>
-            <strong>R squared 0.64</strong> regression model<br/>
+            <strong>82K+ records</strong> across 20 warehouses and 5 factories<br>
+            <strong>R squared 0.64</strong> regression model<br>
             Projected <strong>11.69% reduction</strong> in logistics costs
           </div>
           <div class="proj-pills">
             <span class="proj-pill">R</span><span class="proj-pill">ggplot2</span><span class="proj-pill">dplyr</span><span class="proj-pill">tidyr</span><span class="proj-pill">Regression</span>
           </div>
-          <a href="https://github.com/ankitasaha34/Fast-Fashion-Supply-Chain" class="proj-link-only" target="_blank">View on GitHub</a>
+          <a href="https://github.com/ankitasaha34/Fast-Fashion-Supply-Chain" class="proj-link-only" target="_blank" rel="noopener noreferrer">View on GitHub</a>
         </div>
 
+<div class="project-card">
+          <div class="proj-num">03 / Data Engineering &amp; Cloud</div>
+          <div class="proj-domain">Azure · Power BI · Data Warehouse</div>
+          <div class="proj-title">Retail Analytics Data Warehouse</div>
+          <div class="proj-desc">Cloud-based star schema data warehouse on Azure for 3.4M+ Instacart orders. 5 Power BI dashboards with DAX surfacing sales trends, peak order days, and top-performing products. Self-serve analytics for stakeholders.</div>
+          <div class="proj-metric">
+            <strong>3.4M+ orders</strong> analyzed across Azure pipeline<br>
+            <strong>5 Power BI dashboards</strong> with DAX<br>
+            Identified top reorder product with 70K+ reorders
+          </div>
+          <div class="proj-pills">
+            <span class="proj-pill">Azure Data Factory</span><span class="proj-pill">Power BI</span><span class="proj-pill">DAX</span><span class="proj-pill">Azure SQL</span><span class="proj-pill">Blob Storage</span>
+          </div>
+          <a href="https://github.com/ankitasaha34/Retail_Analytics_A_Power_BI_Solution_Using_Azure_Cloud" class="proj-link-only" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+
+<div class="project-card">
+          <div class="proj-num">04 / Data Engineering</div>
+          <div class="proj-domain">Healthcare · SQL · ML</div>
+          <div class="proj-title">Healthcare Claims Analytics Pipeline</div>
+          <div class="proj-desc">Fact-dimension data model on 4,500+ healthcare claims with analytics-ready schemas. SQL transformations to surface claim spend by provider specialty. ML classification with SMOTE to improve minority detection.</div>
+          <div class="proj-metric">
+            <strong>4,500+ claims</strong> · zero duplicates · zero null IDs<br>
+            <strong>54% recall</strong> on minority class via SMOTE balancing<br>
+            End-to-end automated data quality checks
+          </div>
+          <div class="proj-pills">
+            <span class="proj-pill">Python</span><span class="proj-pill">SQL</span><span class="proj-pill">scikit-learn</span><span class="proj-pill">SMOTE</span><span class="proj-pill">Fact-Dimension Modeling</span>
+          </div>
+          <a href="https://github.com/ankitasaha34/Healthcare_Claims_Analytics_Pipeline" class="proj-link-only" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+
+<div class="project-card">
+          <div class="proj-num">05 / Cloud ML</div>
+          <div class="proj-domain">AWS · SageMaker · Risk Modeling</div>
+          <div class="proj-title">Predicting Car Insurance Claims on AWS</div>
+          <div class="proj-desc">Two-stage ML pipeline on AWS S3 and SageMaker for real-time claim risk scoring. Reduced unnecessary severity scoring by 40% through conditional execution. SHAP for interpretability and risk driver identification.</div>
+          <div class="proj-metric">
+            <strong>40% reduction</strong> in unnecessary severity scoring<br>
+            <strong>AWS SageMaker</strong> for scalable training and inference<br>
+            SHAP-based interpretability for pricing decisions
+          </div>
+          <div class="proj-pills">
+            <span class="proj-pill">AWS SageMaker</span><span class="proj-pill">AWS S3</span><span class="proj-pill">Python</span><span class="proj-pill">SHAP</span><span class="proj-pill">SMOTE</span>
+          </div>
+          <a href="https://github.com/ankitasaha34/Predicting_Car_Insurance_Claims_with_Cloud_Based_Machine_Learning_on_AWS" class="proj-link-only" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+
+<div class="project-card">
+          <div class="proj-num">06 / ML Research</div>
+          <div class="proj-domain">scikit-learn · Classification · Evaluation</div>
+          <div class="proj-title">Breast Cancer ML Classifier Evaluation</div>
+          <div class="proj-desc">Benchmarked and tuned 4 classifiers using cross-validation and ROC analysis. Achieved 99.1% accuracy and 0.99 ROC-AUC with tuned SVM. Compared interpretability vs performance to guide model selection.</div>
+          <div class="proj-metric">
+            <strong>99.1% accuracy</strong> · ROC-AUC 0.99 with tuned SVM<br>
+            4 classifiers benchmarked via GridSearchCV<br>
+            False negative minimization for safer diagnostics
+          </div>
+          <div class="proj-pills">
+            <span class="proj-pill">Python</span><span class="proj-pill">scikit-learn</span><span class="proj-pill">GridSearchCV</span><span class="proj-pill">ROC Analysis</span>
+          </div>
+          <a href="https://github.com/ankitasaha34/Comparative_Evaluation_of_ML_Classifiers_for_Breast_Cancer_Diagnosis" class="proj-link-only" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
       </div>
     </div>
   </div>
@@ -464,66 +544,96 @@
   <div class="divider"></div>
 
   <!-- SKILLS -->
-  <div id="skills" style="padding: 6rem; background: var(--bg);">
+  <div id="skills" class="skills-section">
     <div style="max-width: 1200px; margin: 0 auto;">
       <div class="section-header">
         <div class="section-tag">Technical</div>
         <h2 class="section-title">Skills</h2>
       </div>
       <div class="skills-grid">
-        <div class="skill-block">
-          <div class="skill-block-title">Languages and Query</div>
-          <div class="skill-tags">
-            <span class="skill-tag">SQL</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">R</span>
-            <span class="skill-tag">DAX</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <div class="skill-block-title">BI and Visualization</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Power BI</span>
-            <span class="skill-tag">Tableau</span>
-            <span class="skill-tag">AWS QuickSight</span>
-            <span class="skill-tag">Excel</span>
-            <span class="skill-tag">Plotly</span>
-            <span class="skill-tag">Streamlit</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <div class="skill-block-title">Cloud and Platforms</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Snowflake</span>
-            <span class="skill-tag">AWS Redshift</span>
-            <span class="skill-tag">AWS S3</span>
-            <span class="skill-tag">AWS SageMaker</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <div class="skill-block-title">Data Engineering and ML</div>
-          <div class="skill-tags">
-            <span class="skill-tag">ETL/ELT Pipelines</span>
-            <span class="skill-tag">Dimensional Modeling</span>
-            <span class="skill-tag">Star Schema</span>
-            <span class="skill-tag">Data Quality</span>
-            <span class="skill-tag">scikit-learn</span>
-            <span class="skill-tag">SHAP</span>
-            <span class="skill-tag">Anomaly Detection</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <div class="skill-block-title">Methods and Tools</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Agile</span>
-            <span class="skill-tag">Stakeholder Management</span>
-            <span class="skill-tag">Jira</span>
-            <span class="skill-tag">Alteryx</span>
-            <span class="skill-tag">Advanced Excel</span>
-            <span class="skill-tag">Git/GitHub</span>
-          </div>
-        </div>
-      </div>
+
+  <div class="skill-block">
+    <div class="skill-block-title">Programming</div>
+    <div class="skill-tags">
+      <span class="skill-tag">SQL</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">Pandas</span>
+      <span class="skill-tag">NumPy</span>
+      <span class="skill-tag">R</span>
+      <span class="skill-tag">Git/GitHub</span>
+    </div>
+  </div>
+
+  <div class="skill-block">
+    <div class="skill-block-title">Data Engineering</div>
+    <div class="skill-tags">
+      <span class="skill-tag">ETL/ELT Pipelines</span>
+      <span class="skill-tag">Dimensional Modeling</span>
+      <span class="skill-tag">Star Schema</span>
+      <span class="skill-tag">Data Quality</span>
+      <span class="skill-tag">Data Warehousing</span>
+      <span class="skill-tag">Data Validation</span>
+    </div>
+  </div>
+
+  <div class="skill-block">
+    <div class="skill-block-title">Cloud &amp; Databases</div>
+    <div class="skill-tags">
+      <span class="skill-tag">Snowflake</span>
+      <span class="skill-tag">Oracle</span>
+      <span class="skill-tag">AWS Redshift</span>
+      <span class="skill-tag">AWS S3</span>
+      <span class="skill-tag">AWS SageMaker</span>
+      <span class="skill-tag">Azure Data Factory</span>
+      <span class="skill-tag">Azure SQL</span>
+      <span class="skill-tag">DuckDB</span>
+    </div>
+  </div>
+
+  <div class="skill-block">
+    <div class="skill-block-title">AI &amp; Application Development</div>
+    <div class="skill-tags">
+      <span class="skill-tag">Claude API</span>
+      <span class="skill-tag">RAG</span>
+      <span class="skill-tag">Agentic Workflows</span>
+      <span class="skill-tag">Prompt Engineering</span>
+      <span class="skill-tag">NL-to-SQL</span>
+      <span class="skill-tag">LLM Evaluation</span>
+      <span class="skill-tag">Streamlit</span>
+    </div>
+  </div>
+
+  <div class="skill-block">
+    <div class="skill-block-title">BI &amp; Operational Analytics</div>
+    <div class="skill-tags">
+      <span class="skill-tag">Power BI</span>
+      <span class="skill-tag">Tableau</span>
+      <span class="skill-tag">AWS QuickSight</span>
+      <span class="skill-tag">DAX</span>
+      <span class="skill-tag">Power Query</span>
+      <span class="skill-tag">Advanced Excel</span>
+      <span class="skill-tag">Plotly</span>
+      <span class="skill-tag">KPI Development</span>
+      <span class="skill-tag">Root Cause Analysis</span>
+    </div>
+  </div>
+
+  <div class="skill-block">
+    <div class="skill-block-title">Machine Learning &amp; Statistics</div>
+    <div class="skill-tags">
+      <span class="skill-tag">scikit-learn</span>
+      <span class="skill-tag">Regression</span>
+      <span class="skill-tag">Classification</span>
+      <span class="skill-tag">ANOVA</span>
+      <span class="skill-tag">Hypothesis Testing</span>
+      <span class="skill-tag">Anomaly Detection</span>
+      <span class="skill-tag">Model Evaluation</span>
+      <span class="skill-tag">SHAP</span>
+      <span class="skill-tag">SMOTE</span>
+    </div>
+  </div>
+
+</div>
       <div style="margin-top: 2.5rem;">
         <div class="section-tag" style="margin-bottom: 1rem;">Certifications</div>
         <div class="certs">
@@ -595,24 +705,24 @@
               <div class="ai-proj-mini-title">AI Content Safety Classifier</div>
               <div class="ai-proj-mini-desc">ML and Claude API dual-signal pipeline. 86% recall, 49% disagreement rate.</div>
               <div class="ai-proj-mini-links">
-                <a href="https://content-safety-classifier.streamlit.app/" class="ai-proj-mini-link ai-proj-mini-link-primary" target="_blank">Demo</a>
-                <a href="https://github.com/ankitasaha34/content-safety-classifier" class="ai-proj-mini-link ai-proj-mini-link-secondary" target="_blank">GitHub</a>
+                <a href="https://content-safety-classifier.streamlit.app/" class="ai-proj-mini-link ai-proj-mini-link-primary" target="_blank" rel="noopener noreferrer">Demo</a>
+                <a href="https://github.com/ankitasaha34/content-safety-classifier" class="ai-proj-mini-link ai-proj-mini-link-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
               </div>
             </div>
             <div class="ai-proj-mini">
               <div class="ai-proj-mini-title">T&S Ops Dashboard</div>
               <div class="ai-proj-mini-desc">90-day ops monitoring with attack detection and Claude weekly summaries.</div>
               <div class="ai-proj-mini-links">
-                <a href="https://ankita-ts-dashboard.streamlit.app/" class="ai-proj-mini-link ai-proj-mini-link-primary" target="_blank">Demo</a>
-                <a href="https://github.com/ankitasaha34/ts-ops-dashboard" class="ai-proj-mini-link ai-proj-mini-link-secondary" target="_blank">GitHub</a>
+                <a href="https://ankita-ts-dashboard.streamlit.app/" class="ai-proj-mini-link ai-proj-mini-link-primary" target="_blank" rel="noopener noreferrer">Demo</a>
+                <a href="https://github.com/ankitasaha34/ts-ops-dashboard" class="ai-proj-mini-link ai-proj-mini-link-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
               </div>
             </div>
             <div class="ai-proj-mini">
               <div class="ai-proj-mini-title">T&S Analyst Copilot</div>
               <div class="ai-proj-mini-desc">NL-to-SQL with agentic retry, guardrails, and chart auto-detection.</div>
               <div class="ai-proj-mini-links">
-                <a href="https://ankita-ts-copilot.streamlit.app/" class="ai-proj-mini-link ai-proj-mini-link-primary" target="_blank">Demo</a>
-                <a href="https://github.com/ankitasaha34/ts-analyst-copilot" class="ai-proj-mini-link ai-proj-mini-link-secondary" target="_blank">GitHub</a>
+                <a href="https://ankita-ts-copilot.streamlit.app/" class="ai-proj-mini-link ai-proj-mini-link-primary" target="_blank" rel="noopener noreferrer">Demo</a>
+                <a href="https://github.com/ankitasaha34/ts-analyst-copilot" class="ai-proj-mini-link ai-proj-mini-link-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
               </div>
             </div>
           </div>
@@ -622,7 +732,7 @@
           <div class="tl-dot"></div>
           <div class="tl-tag">What is next</div>
           <div class="tl-title">Embeddings, RAG, and deeper evaluation</div>
-          <div class="tl-desc">Planning to study vector embeddings and retrieval-augmented generation next. I want to understand how to build systems that retrieve relevant context before generating, which would make analyst tools dramatically more powerful. Also planning to go deeper on LLM evaluation frameworks.</div>
+          <div class="tl-desc">Building on my RAG prototype experience by studying vector embeddings, retrieval evaluation, and more reliable agentic workflows. I want to turn these techniques into practical, well-tested applications.</div>
           <div class="tl-honest">"Still learning. That is the honest answer."</div>
         </div>
 
@@ -633,11 +743,11 @@
   <!-- CONTACT -->
   <div class="contact-section" id="contact">
     <h2>Let's work together</h2>
-    <p>Open to Data Analyst, Business Analyst, BI Engineer, and Analytics Engineer roles. Graduating May 2026. Available from June 29, 2026 on F-1 OPT with STEM extension eligible for 3 years.</p>
+    <p>Open to full-time opportunities in data engineering, analytics engineering, business intelligence, and AI. UIUC master’s graduate, STEM OPT eligible, and open to relocation.</p>
     <div class="contact-links">
       <a href="mailto:ankitasaha34@gmail.com" class="btn btn-gold">ankitasaha34@gmail.com</a>
-      <a href="https://www.linkedin.com/in/ankitasaha34/" class="btn btn-outline" target="_blank">LinkedIn</a>
-      <a href="https://github.com/ankitasaha34" class="btn btn-outline" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/ankitasaha34/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/ankitasaha34" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </div>
 
